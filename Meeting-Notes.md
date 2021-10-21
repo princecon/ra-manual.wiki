@@ -1,26 +1,24 @@
 ## Notes
 
-It is important to keep a record of interactions such as team meetings, comments received during seminar presentations, and correspondences with outside parties. Interactions should be documented with the date and title of communication in a `Notes` page for the Wiki of the project repository. 
+It is important to keep a record of interactions such as team meetings, comments received during seminar presentations, and correspondences with outside parties. 
 
-Notes from an interaction can be archived either in the same `Notes` page or in a Google Doc on Google Drive. The preferred place to store notes is in a Google Doc given its collaborative nature. However, if storing notes in a Google Doc, please ensure that the permissions of the Google Doc have been set appropriately and include a link to the Google Doc in the `Notes` page. If storing notes in the `Notes` page, save the contents under a collapsible section.  Examples have been included below.
+There is are many ways to take and store your notes. Here is one example of a note-taking system. 
 
-#### Storing notes in a collapsible section
+### Obsidian + Dropbox 
 
-<details> 
+Obsidian is an open-source software available for all platforms. It is a beautiful and simple digital product. 
 
-<summary>YYYY-MM-DD Team Meeting</summary>
+Any text entry is written in Markdown and every Markdown file can be categorized into folders. The functionality allows you to create bullet points, links to other files, hashtags which allow for quick searches, and many more. 
 
-Notes
+I encourage you to look into this productivity tool on their website or on Youtube:
+- [Obsidian website](https://obsidian.md/)
+- [Intro to Obsidian on Youtube](https://www.youtube.com/watch?v=bBk2kg8Gm_U&ab_channel=LinkingYourThinking)
 
-</details>
+The great part about Obsidian is that you can perfectly store your notes on Dropbox and access them on any device with an internet connection. Here is a video on that on Youtube:
+- [Intro to Obsidian+Dropbox on Youtube](https://www.youtube.com/watch?v=jLUoEy9iY_4&ab_channel=TheProductiveEngineer)
 
-#### Storing notes in an external link
 
-[YYYY-MM-DD Email with Matthew Gentzkow]()
 
-## Related Literature
-
-Related literature for a project should be saved on Dropbox under a folder titled `Literature`. Do not save related literature in the project repository for XXX.
 
 
 
