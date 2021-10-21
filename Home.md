@@ -1,4 +1,4 @@
-### Welcome to the Princecon Wiki page!
+### Welcome to the Princecon RA manual page!
 
 This wiki is meant to serve the needs of Research Assistants / Predocs in the Princeton Economics community and beyond.
 
